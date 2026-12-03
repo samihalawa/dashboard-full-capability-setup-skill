@@ -158,9 +158,9 @@ versus interest, broad/AI matching, generated copy, final-URL expansion, convers
 goals and active bid adjustments. An average daily budget is not a hard daily
 cap, and a bid limit must be assessed with the strategy's adjustment rules.
 
-An explicit later instruction to change these choices supersedes the earlier
-choice for that exact target. Do not preserve an old restriction against a clear
-new request, or undo one merely because an unrelated feature is being enabled.
+For each exact target, the user's most recent explicit instruction about these
+choices governs. Do not keep a restriction the user has since lifted, and do not
+undo one merely because an unrelated feature is being enabled.
 
 ## Prove capability where it is consumed
 
